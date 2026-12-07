@@ -1,0 +1,21 @@
+name = "abcmax-leads"
+main = "index.js"
+account_id = "429ba10e3979a0696d7c8719b4d9913d"
+compatibility_date = "2026-11-01"
+compatibility_flags = []
+workers_dev = true
+preview_urls = true
+# Deployed module is already bundled. Upload it unchanged.
+no_bundle = true
+
+# Plain-text binding. Public hostnames, not a secret.
+[vars]
+TURNSTILE_HOSTNAMES = "abcmax.net,www.abcmax.net,abcmax.pages.dev,click2leads.com,www.click2leads.com,click2leads-v2.pages.dev"
+
+# Send Email binding. The deployed binding has no destination restriction.
+[[send_email]]
+name = "EMAIL"
+
+# Secret names only. Values are not stored in this archive.
+[secrets]
+required = ["TURNSTILE_SECRET"]
